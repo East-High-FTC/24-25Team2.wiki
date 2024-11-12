@@ -6,15 +6,15 @@ A = Turn Drive Mode Off
 
 B = Move Servo between set positions (Commented out/Not working)
 
-Right Trigger = Start Intake Motors
+Right Trigger = Start Intake Motors (Commented out/Not working)
 
-Left Trigger = Start Outtake/Reverse Intake Motors
+Left Trigger = Start Outtake/Reverse Intake Motors (Commented out/Not working)
 
-Dpad Down = Lower arm
+Dpad Down = Lower arm (Commented out/Not working)
 
-Dpad Up = Raise arm
+Dpad Up = Raise arm (Commented out/Not working)
 
-Right Bumper = Lower Motor Power
+Right Bumper = Lower Motor Power (Commented out/Not working)
 
 Missing Controls: Extend arm
 
