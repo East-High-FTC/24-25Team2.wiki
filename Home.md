@@ -1,6 +1,6 @@
 Welcome to the 24-25Team2 wiki!
 
-**Gamepad Controls(Logitech):**
+### **Gamepad Controls(Logitech):**
 
 X = Turn Drive Mode On
 
