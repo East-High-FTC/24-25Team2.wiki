@@ -1,8 +1,8 @@
 ### **Gamepad Controls(Logitech):**
 
-X = Turn Drive Mode On
+X = Turn Drive Mode On (Yes Rot)
 
-A = Turn Drive Mode Off
+A = Turn Drive Mode Off (No Rot)
 
 B = Move Servo between set positions (Commented out/Not working)
 
